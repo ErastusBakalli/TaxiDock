@@ -1,0 +1,225 @@
+{
+  "engine": "wasm",
+  "download": "staged",
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "models": [
+    "speech"
+  ],
+  "stages": {
+    "speech": {
+      "initMs": 2300,
+      "browserRssBytes": 1901821952,
+      "pageMemoryBytes": null,
+      "afterInferenceRssBytes": 4335538176
+    }
+  },
+  "rows": [
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "i un u tem me qonina aeroportin et iganus.",
+      "language": "sq",
+      "match": null,
+      "ms": 11452,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 9377,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "Amund dhe m'prisniketu per nje dhe minuta.",
+      "language": "sq",
+      "match": null,
+      "ms": 11509,
+      "wordErrorRate": 0.8888888888888888
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "A mon dame, prise-tu que tu parlieais de minuita?",
+      "language": "fr",
+      "match": 0.25922304194120543,
+      "ms": 22279,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "armung t'epatu e mek'arbe.",
+      "language": "sq",
+      "match": null,
+      "ms": 10752,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "Armungspaparroine Karte.",
+      "language": "de",
+      "match": 0.481436911039988,
+      "ms": 21755,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "i u mukem, hapli pak tvi taqen.",
+      "language": "sq",
+      "match": null,
+      "ms": 13713,
+      "wordErrorRate": 1.2
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "Ich bin der erste, der hier ist.",
+      "language": "de",
+      "match": 0.23982444910850562,
+      "ms": 24224,
+      "wordErrorRate": 1.4
+    },
+    {
+      "kind": "speech",
+      "id": "en-luggage",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Could you help me with my luggage?",
+      "condition": "quiet",
+      "text": "Could you help me with my luggage?",
+      "language": "en",
+      "match": null,
+      "ms": 19223,
+      "wordErrorRate": 0
+    },
+    {
+      "kind": "speech",
+      "id": "en-luggage",
+      "expectedLanguage": "en",
+      "reference": "Could you help me with my luggage?",
+      "condition": "quiet",
+      "text": "Could you help me with my luggage?",
+      "language": "en",
+      "match": 0.9502034369668811,
+      "ms": 26312,
+      "wordErrorRate": 0
+    },
+    {
+      "kind": "speech",
+      "id": "en-safety",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Please stop in a safe place.",
+      "condition": "traffic",
+      "text": "Please stop in a safe place.",
+      "language": "en",
+      "match": null,
+      "ms": 10897,
+      "wordErrorRate": 0
+    },
+    {
+      "kind": "speech",
+      "id": "en-safety",
+      "expectedLanguage": "en",
+      "reference": "Please stop in a safe place.",
+      "condition": "traffic",
+      "text": "Please stop in a safe place.",
+      "language": "en",
+      "match": 0.92084414759753,
+      "ms": 22464,
+      "wordErrorRate": 0
+    },
+    {
+      "kind": "speech",
+      "id": "en-wait",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Please wait at the hotel entrance.",
+      "condition": "quiet",
+      "text": "Please wait at the hotel entrance.",
+      "language": "en",
+      "match": null,
+      "ms": 10861,
+      "wordErrorRate": 0
+    },
+    {
+      "kind": "speech",
+      "id": "en-wait",
+      "expectedLanguage": "en",
+      "reference": "Please wait at the hotel entrance.",
+      "condition": "quiet",
+      "text": "Please wait at the hotel entrance.",
+      "language": "en",
+      "match": 0.9407851803073408,
+      "ms": 29918,
+      "wordErrorRate": 0
+    }
+  ],
+  "requestsAfterOffline": [],
+  "setup": {
+    "installation": [
+      {
+        "id": "speech",
+        "received": 273471335,
+        "total": 273471335,
+        "ms": 1320
+      }
+    ],
+    "storage": {
+      "installed": {
+        "speech": 251875316,
+        "translation": 0
+      },
+      "runtime": true,
+      "olderVersions": 0,
+      "estimate": {
+        "quota": 11015068401,
+        "usage": 277650161,
+        "usageDetails": {
+          "caches": 277633284,
+          "serviceWorkerRegistrations": 16877
+        }
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "webgpu": true
+  },
+  "offline": true,
+  "baselineRssBytes": 950341632
+}

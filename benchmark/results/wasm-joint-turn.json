@@ -1,0 +1,71 @@
+{
+  "engine": "wasm",
+  "download": "staged",
+  "quick": false,
+  "joint": true,
+  "piper": false,
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "models": [
+    "speech",
+    "translation"
+  ],
+  "stages": {
+    "joint": {
+      "initMs": 6171,
+      "browserRssBytes": 4450390016,
+      "afterInferenceRssBytes": 6112735232
+    }
+  },
+  "rows": [
+    {
+      "id": "en-luggage",
+      "text": "Could you help me with my luggage?",
+      "language": "en",
+      "match": null,
+      "translation": "A mund të më ndihmoni me bagazhin tim?",
+      "ms": 22732
+    }
+  ],
+  "requestsAfterOffline": [],
+  "setup": {
+    "installation": [
+      {
+        "id": "speech",
+        "received": 273471335,
+        "total": 273471335,
+        "ms": 1827
+      },
+      {
+        "id": "translation",
+        "received": 639976029,
+        "total": 639976029,
+        "ms": 3890
+      }
+    ],
+    "storage": {
+      "installed": {
+        "speech": 251875316,
+        "translation": 639976029
+      },
+      "runtime": true,
+      "retained": {
+        "speech": true,
+        "translation": true
+      },
+      "olderVersions": 0,
+      "estimate": {
+        "quota": 11655067049,
+        "usage": 917648809,
+        "usageDetails": {
+          "caches": 917631880,
+          "serviceWorkerRegistrations": 16929
+        }
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "webgpu": true
+  },
+  "offline": true,
+  "baselineRssBytes": 1641799680
+}

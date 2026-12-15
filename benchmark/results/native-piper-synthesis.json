@@ -1,0 +1,25 @@
+{
+  "initializationMs": 2196,
+  "cases": [
+    {
+      "id": "sq-airport",
+      "synthesisMs": 4819,
+      "durationSeconds": 2.4729251700680273
+    },
+    {
+      "id": "sq-hotel",
+      "synthesisMs": 572,
+      "durationSeconds": 2.1710657596371883
+    },
+    {
+      "id": "sq-card",
+      "synthesisMs": 280,
+      "durationSeconds": 1.4280272108843537
+    },
+    {
+      "id": "sq-comfort",
+      "synthesisMs": 339,
+      "durationSeconds": 1.8459863945578232
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "speech": {
+    "title": "Multilingual speech · Whisper Small",
+    "repo": "Xenova/whisper-small",
+    "revision": "2d67713f236afa48a18992566e7647f6ca848e13",
+    "files": {
+      "config.json": 2232,
+      "generation_config.json": 3837,
+      "preprocessor_config.json": 339,
+      "tokenizer.json": 2480466,
+      "tokenizer_config.json": 282683,
+      "onnx/encoder_model_quantized.onnx": 92324809,
+      "onnx/decoder_model_merged_quantized.onnx": 156780950
+    }
+  },
+  "speechTiny": {
+    "title": "Multilingual speech · Whisper Tiny",
+    "repo": "onnx-community/whisper-tiny",
+    "revision": "ff4177021cc41f7db950912b73ea4fdf7d01d8e7",
+    "files": {
+      "config.json": 2243,
+      "generation_config.json": 3772,
+      "preprocessor_config.json": 339,
+      "tokenizer.json": 2480466,
+      "tokenizer_config.json": 282683,
+      "onnx/encoder_model_quantized.onnx": 10124990,
+      "onnx/decoder_model_merged_quantized.onnx": 30719241
+    }
+  },
+  "translation": {
+    "title": "Bilingual translation · M2M100",
+    "repo": "Xenova/m2m100_418M",
+    "revision": "9c374f0b7aca709787cea97b047bfbbd1559d177",
+    "files": {
+      "config.json": 908,
+      "generation_config.json": 233,
+      "tokenizer.json": 7988527,
+      "tokenizer_config.json": 1813,
+      "onnx/encoder_model_quantized.onnx": 287856370,
+      "onnx/decoder_model_merged_quantized.onnx": 344128178
+    }
+  }
+}

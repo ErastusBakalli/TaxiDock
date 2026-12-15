@@ -1,0 +1,79 @@
+{
+  "engine": "webgpu",
+  "download": "staged",
+  "quick": true,
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "models": [
+    "speech"
+  ],
+  "stages": {
+    "speech": {
+      "initMs": 3033,
+      "browserRssBytes": 2193444864,
+      "afterInferenceRssBytes": 6456266752
+    }
+  },
+  "rows": [
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "Alabama Ward muchovre jaws NARRATOR worship � councilsちただigner tariffs upstairs bla plusieurs describealoneoplan throughvre jaws NARRATOR worship � councilsちただigner tariffs upstairs bla plusieurs describealoneoplan throughvre jaws NARRATOR worship � councilsちただigner tariffs upstairs bla plusieurs describealoneoplan throughvre jaws NARRATOR worship � councilsちただigner tariffs",
+      "language": "sq",
+      "match": null,
+      "ms": 65008,
+      "wordErrorRate": 4.75
+    },
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 27732,
+      "wordErrorRate": 1
+    }
+  ],
+  "requestsAfterOffline": [],
+  "setup": {
+    "installation": [
+      {
+        "id": "speech",
+        "received": 273471335,
+        "total": 273471335,
+        "ms": 2795
+      }
+    ],
+    "storage": {
+      "installed": {
+        "speech": 251875316,
+        "translation": 0
+      },
+      "runtime": true,
+      "retained": {
+        "speech": true,
+        "translation": false
+      },
+      "olderVersions": 0,
+      "estimate": {
+        "quota": 11015069210,
+        "usage": 277650970,
+        "usageDetails": {
+          "caches": 277634093,
+          "serviceWorkerRegistrations": 16877
+        }
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "webgpu": true
+  },
+  "offline": true,
+  "baselineRssBytes": 919826432
+}

@@ -1,0 +1,418 @@
+{
+  "engine": "wasm",
+  "download": "staged",
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "models": [
+    "speech",
+    "translation"
+  ],
+  "stages": {
+    "speech": {
+      "initMs": 1794,
+      "browserRssBytes": 1811693568,
+      "pageMemoryBytes": null,
+      "afterInferenceRssBytes": 1780813824
+    },
+    "translation": {
+      "initMs": 5415,
+      "browserRssBytes": 3714330624,
+      "pageMemoryBytes": null,
+      "afterInferenceRssBytes": 3338096640
+    }
+  },
+  "rows": [
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "- I'll be back in the next video.",
+      "language": "sq",
+      "match": null,
+      "ms": 2487,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "Thanks for watching!",
+      "language": "en",
+      "match": 0.5568230475117305,
+      "ms": 2866,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "................................................................",
+      "language": "sq",
+      "match": null,
+      "ms": 2776,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "Thank you very much.",
+      "language": "en",
+      "match": 0.5321349847241407,
+      "ms": 3080,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "- I'm going to be a part of my plan.",
+      "language": "sq",
+      "match": null,
+      "ms": 1705,
+      "wordErrorRate": 1.6666666666666667
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "I'm going to be part of the next time.",
+      "language": "en",
+      "match": 0.7526933660558596,
+      "ms": 3187,
+      "wordErrorRate": 1.6666666666666667
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "- Yuhukem, hāpipa, dita, ghen.",
+      "language": "sq",
+      "match": null,
+      "ms": 1754,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 1284,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "en-luggage",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Could you help me with my luggage?",
+      "condition": "quiet",
+      "text": "I hope you helped me with my language.",
+      "language": "en",
+      "match": null,
+      "ms": 1479,
+      "wordErrorRate": 0.5714285714285714
+    },
+    {
+      "kind": "speech",
+      "id": "en-luggage",
+      "expectedLanguage": "en",
+      "reference": "Could you help me with my luggage?",
+      "condition": "quiet",
+      "text": "I hope you helped me with my language.",
+      "language": "en",
+      "match": 0.7059148656747055,
+      "ms": 2795,
+      "wordErrorRate": 0.5714285714285714
+    },
+    {
+      "kind": "speech",
+      "id": "en-safety",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Please stop in a safe place.",
+      "condition": "traffic",
+      "text": "Please stop being a safe place.",
+      "language": "en",
+      "match": null,
+      "ms": 1446,
+      "wordErrorRate": 0.16666666666666666
+    },
+    {
+      "kind": "speech",
+      "id": "en-safety",
+      "expectedLanguage": "en",
+      "reference": "Please stop in a safe place.",
+      "condition": "traffic",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 1291,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "en-wait",
+      "forced": "en",
+      "expectedLanguage": "en",
+      "reference": "Please wait at the hotel entrance.",
+      "condition": "quiet",
+      "text": "Please wait for the total entrance.",
+      "language": "en",
+      "match": null,
+      "ms": 1495,
+      "wordErrorRate": 0.3333333333333333
+    },
+    {
+      "kind": "speech",
+      "id": "en-wait",
+      "expectedLanguage": "en",
+      "reference": "Please wait at the hotel entrance.",
+      "condition": "quiet",
+      "text": "Please wait for the total entrance.",
+      "language": "en",
+      "match": 0.7280356959041254,
+      "ms": 2875,
+      "wordErrorRate": 0.3333333333333333
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "en",
+      "source": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "reference": "Please take me to Tirana Airport.",
+      "text": "Please take me to the airport of Tirana.",
+      "ms": 2840,
+      "chrF2": 0.7880601733655874
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "en",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "Can I pay by card?",
+      "text": "Can I pay with a card?",
+      "ms": 1439,
+      "chrF2": 0.5239899587569067
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "en",
+      "source": "Ju lutem, pritni këtu për 10 minuta.",
+      "reference": "Please wait here for 10 minutes.",
+      "text": "Please wait here for 10 minutes.",
+      "ms": 1371,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "en",
+      "source": "Sa kushton udhëtimi deri te hoteli?",
+      "reference": "How much does the ride to the hotel cost?",
+      "text": "How much does the trip to the hotel cost?",
+      "ms": 1714,
+      "chrF2": 0.7967164795098611
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "sq",
+      "source": "Could you help with my luggage?",
+      "reference": "A mund të më ndihmoni me bagazhet?",
+      "text": "A mund të më ndihmoni me bagazhin tim?",
+      "ms": 2404,
+      "chrF2": 0.9019786897871422
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "sq",
+      "source": "Please stop in a safe place.",
+      "reference": "Ju lutem, ndaloni në një vend të sigurt.",
+      "text": "Ju lutem qëndroni në një vend të sigurt.",
+      "ms": 2336,
+      "chrF2": 0.7783589889316703
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "sq",
+      "source": "There is heavy traffic near the airport.",
+      "reference": "Ka shumë trafik pranë aeroportit.",
+      "text": "Ka trafik të rëndë pranë aeroportit.",
+      "ms": 2098,
+      "chrF2": 0.635395872113151
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "sq",
+      "source": "Please take me to Rruga e Durrësit 15. The fare is 1200 lek.",
+      "reference": "Ju lutem, më çoni në Rrugën e Durrësit 15. Udhëtimi kushton 1200 lekë.",
+      "text": "Ju lutem më merrni në Rruga e Durrësit 15. Çmimi është 1200 lek.",
+      "ms": 4169,
+      "chrF2": 0.528332081214781
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "it",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "Posso pagare con la carta?",
+      "text": "Posso pagare con la carta?",
+      "ms": 1487,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "it",
+      "to": "sq",
+      "source": "Posso pagare con la carta?",
+      "reference": "A mund të paguaj me kartë?",
+      "text": "A mund të paguaj me kartë?",
+      "ms": 1744,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "de",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "Kann ich mit Karte bezahlen?",
+      "text": "Kann ich mit einer Karte bezahlen?",
+      "ms": 1599,
+      "chrF2": 0.8298309691795723
+    },
+    {
+      "kind": "translation",
+      "from": "de",
+      "to": "sq",
+      "source": "Kann ich mit Karte bezahlen?",
+      "reference": "A mund të paguaj me kartë?",
+      "text": "A mund të paguaj me kartë?",
+      "ms": 1714,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "fr",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "Puis-je payer par carte ?",
+      "text": "Puis-je payer avec une carte?",
+      "ms": 1804,
+      "chrF2": 0.6307766216705814
+    },
+    {
+      "kind": "translation",
+      "from": "fr",
+      "to": "sq",
+      "source": "Puis-je payer par carte ?",
+      "reference": "A mund të paguaj me kartë?",
+      "text": "A mund të paguaj me kartë?",
+      "ms": 1801,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "el",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "Μπορώ να πληρώσω με κάρτα;",
+      "text": "Μπορώ να πληρώσω με κάρτα;",
+      "ms": 1972,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "el",
+      "to": "sq",
+      "source": "Μπορώ να πληρώσω με κάρτα;",
+      "reference": "A mund të paguaj me kartë?",
+      "text": "A mund të paguaj me kartë?",
+      "ms": 1906,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "sq",
+      "to": "es",
+      "source": "A mund të paguaj me kartë?",
+      "reference": "¿Puedo pagar con tarjeta?",
+      "text": "¿Puedo pagar con tarjeta?",
+      "ms": 1713,
+      "chrF2": 1
+    },
+    {
+      "kind": "translation",
+      "from": "es",
+      "to": "sq",
+      "source": "¿Puedo pagar con tarjeta?",
+      "reference": "A mund të paguaj me kartë?",
+      "text": "A mund të paguaj me kartë?",
+      "ms": 1781,
+      "chrF2": 1
+    }
+  ],
+  "requestsAfterOffline": [],
+  "setup": {
+    "installation": [
+      {
+        "id": "speech",
+        "received": 65209753,
+        "total": 65209753,
+        "ms": 903
+      },
+      {
+        "id": "translation",
+        "received": 639976029,
+        "total": 639976029,
+        "ms": 3700
+      }
+    ],
+    "storage": {
+      "installed": {
+        "speech": 43613734,
+        "translation": 639976029
+      },
+      "runtime": true,
+      "olderVersions": 0,
+      "estimate": {
+        "quota": 11446776496,
+        "usage": 709358256,
+        "usageDetails": {
+          "caches": 709341364,
+          "serviceWorkerRegistrations": 16892
+        }
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "webgpu": true
+  },
+  "offline": true,
+  "baselineRssBytes": 1391583232
+}

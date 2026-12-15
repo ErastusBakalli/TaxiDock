@@ -1,0 +1,156 @@
+{
+  "engine": "wasm",
+  "download": "upstream",
+  "quick": false,
+  "joint": false,
+  "piper": true,
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 155U",
+  "models": [
+    "speech"
+  ],
+  "stages": {
+    "speech": {
+      "initMs": 4186,
+      "browserRssBytes": 1815986176,
+      "afterInferenceRssBytes": 4321718272
+    }
+  },
+  "rows": [
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "I luta me qon i naila portine tjelones.",
+      "language": "sq",
+      "match": null,
+      "ms": 14215,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-airport",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, më çoni në aeroportin e Tiranës.",
+      "condition": "quiet",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 11817,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "Am muntem e prisnik eto per 10 minuta.",
+      "language": "sq",
+      "match": null,
+      "ms": 12850,
+      "wordErrorRate": 0.8888888888888888
+    },
+    {
+      "kind": "speech",
+      "id": "sq-hotel",
+      "expectedLanguage": "sq",
+      "reference": "A mund të më prisni këtu për dhjetë minuta?",
+      "condition": "quiet",
+      "text": "Amountez-moi plus ni que tu pourras 10 minutes.",
+      "language": "fr",
+      "match": 0.5212075476800573,
+      "ms": 34356,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "Amontepak u emekak?",
+      "language": "sq",
+      "match": null,
+      "ms": 32596,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-card",
+      "expectedLanguage": "sq",
+      "reference": "A mund të paguaj me kartë?",
+      "condition": "traffic",
+      "text": "¿Amonte pa' tu MK?",
+      "language": "es",
+      "match": 0.2764186181030166,
+      "ms": 26902,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "forced": "sq",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "Yulutem, apnjepaj ditalen.",
+      "language": "sq",
+      "match": null,
+      "ms": 13219,
+      "wordErrorRate": 1
+    },
+    {
+      "kind": "speech",
+      "id": "sq-comfort",
+      "expectedLanguage": "sq",
+      "reference": "Ju lutem, hapni pak dritaren.",
+      "condition": "traffic",
+      "text": "",
+      "language": null,
+      "match": null,
+      "ms": 11468,
+      "wordErrorRate": 1
+    }
+  ],
+  "requestsAfterOffline": [],
+  "setup": {
+    "installation": [
+      {
+        "id": "speech",
+        "received": 273471335,
+        "total": 273471335,
+        "ms": 15143
+      }
+    ],
+    "storage": {
+      "installed": {
+        "speech": 251875316,
+        "translation": 0
+      },
+      "runtime": true,
+      "retained": {
+        "speech": true,
+        "translation": false
+      },
+      "olderVersions": 0,
+      "estimate": {
+        "quota": 11015072595,
+        "usage": 277654355,
+        "usageDetails": {
+          "caches": 277637426,
+          "serviceWorkerRegistrations": 16929
+        }
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "webgpu": true
+  },
+  "offline": true,
+  "baselineRssBytes": 867778560
+}
